@@ -1,0 +1,67 @@
+/* ExpenseTracker.css */
+
+/* Container Layout */
+.expense-tracker-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f0f4f8 0%, #dbeafe 50%, #e0e7ff 100%);
+  padding: 2rem;
+}
+
+.expense-tracker-header {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #4f46e5;
+  margin-bottom: 2rem;
+}
+
+.expense-tracker-form {
+  margin-bottom: 2rem;
+}
+
+/* Table Wrapper */
+.expense-tracker-table {
+  background: white;
+  border-radius: 1rem;
+  padding: 1rem;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+  overflow-x: auto;
+}
+
+.expense-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.expense-table th {
+  background-color: #6366f1;
+  color: white;
+  font-weight: 600;
+  padding: 1rem;
+  text-align: left;
+}
+
+.expense-table td {
+  padding: 1rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.expense-table tr:hover {
+  background-color: #f3f4f6;
+  transition: background-color 0.2s ease;
+}
+
+@media (max-width: 640px) {
+  .expense-tracker-container {
+    padding: 1rem;
+  }
+
+  .expense-tracker-header {
+    font-size: 1.5rem;
+  }
+
+  .expense-table th,
+  .expense-table td {
+    padding: 0.75rem;
+  }
+}
